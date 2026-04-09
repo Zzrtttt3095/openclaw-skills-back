@@ -1,0 +1,14 @@
+# OpenClaw generated files
+.openclaw/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Runtime files
+*.pid
+*.sock
+
+# Private data (keep these out of git)
+memory/*.md
+!memory/.gitkeep
